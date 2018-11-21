@@ -1,0 +1,3 @@
+order class is responsible for making orders. It has pointer to a track (m_track) and pointers to booked seats in m_selected seat array of pointers. Every order object is saved in order_v vector, just as track objects in track_v vector.  Some members of this class contains information from track class: track date (track_date), track title (track_title) and track id (track_id) - in case of deleting object pointed by m_track.
+### finish_order member function 
+it should be called after user selected all wanted seats. It gets all selected seats from selected_v (see room class), save them in m_selected array and book them (through book_selected function from room class).
