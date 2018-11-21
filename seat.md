@@ -4,7 +4,7 @@ Class members:
 should be set as false when a seat is booked/selected
 # int m_row, int m_nr
 place of a seat in a room
-# constructor
+### constructor
 seat objects are made only in a 2D array, so there is no place for arguments
-#member functions
+## member functions
 simple getters and setters
