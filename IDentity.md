@@ -1,0 +1,3 @@
+this class is made to provide functionality around objects which need to have their own id and name. It is a parent class to classes movie, user, order, room.
+### long static int id_global
+this member is increased (in constructor) every time IDentity (or any subclass - IDentity constructor is called in every subclass constructor's initializer list) object is created. Also, in constructor, value of id_global is assigned to m_id, so there can not be two or more objects with the same id.
