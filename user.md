@@ -1,0 +1,1 @@
+user class functionality is limited to contain basic information about user. Every created user is added to this vector.
